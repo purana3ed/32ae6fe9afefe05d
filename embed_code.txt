@@ -1,0 +1,8 @@
+Video URL:
+https://purana3ed.github.io/player/?list=https://raw.githubusercontent.com/purana3ed/32ae6fe9afefe05d/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://purana3ed.github.io/player/?list=https://raw.githubusercontent.com/purana3ed/32ae6fe9afefe05d/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/77504e59fc00d1d9388ca91f41c16f7d.srt
